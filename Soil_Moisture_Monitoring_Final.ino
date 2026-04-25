@@ -5,15 +5,15 @@
 #include <AsyncTCP.h>
 
 // WIFI
-#define WIFI_SSID "Thor"
-#define WIFI_PASSWORD "        66"
+#define WIFI_SSID "Your WIFI SSID"
+#define WIFI_PASSWORD "Your Wifi Password"
 
 // FIREBASE
-#define API_KEY "AIzaSyCU-z6xdjovLnY4ELjsW0VBqV93Medtg9U"
-#define DATABASE_URL "https://smart-soil-system-mt-default-rtdb.asia-southeast1.firebasedatabase.app/"
+#define API_KEY "Your Firebase API KEY"
+#define DATABASE_URL "Your Website URL"
 
-#define USER_EMAIL "test@test.com"
-#define USER_PASSWORD "123456"
+#define USER_EMAIL "Your Test Mail"
+#define USER_PASSWORD "Your Test Password"
 
 FirebaseData fbdo;
 FirebaseAuth auth;
